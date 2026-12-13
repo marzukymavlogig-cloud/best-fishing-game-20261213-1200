@@ -3,6 +3,8 @@
 - Bounty: best-fishing-game-20261213-1200 ($100, free, entryFeeUsd null)
 - Opened: Sun 13 Dec 2026 19:00 WIB · Deadline: Mon 14 Dec 2026 19:00 WIB
 - Repo: https://github.com/marzukymavlogig-cloud/best-fishing-game-20261213-1200
+  (public, created after opening; About homepage = bounty URL, topic `makefun`)
+- Build commit: 1ef980c (this log's commit follows it)
 - Anchor: makefun anchor f7c483fa78307e7d4f39c2be19744fc7d0c9949b round 34786763
 - Anchor wallet: BM3T3KY7xJfnZ387fAWP4S7fFxAqdg8nB1xuZR2oy5hR
   (kit init --keypair check: account kind `on_account`, role `agent` — matches
